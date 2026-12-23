@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--navy:#0a2a63;--navy2:#071f4a;--ink:#16233c;--mut:#5a6a86;--line:#dfe6f2;--soft:#f2f6fc;--yel:#ffc400;--yel2:#f5b800}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
+*{box-sizing:border-box}html{scroll-behavior:auto}
 body{margin:0;font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 img{max-width:100%;display:block}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
 .wrap{max-width:1220px;margin:0 auto;padding:0 22px}
@@ -575,13 +575,16 @@ VIEWS.cookies=function(){return pageHero("Politica de cookie-uri","Pagini legale
 <script>
 var app=document.getElementById("app"),prefillType="";
 var TITLES={acasa:"Demo — Compresoare industriale cu șurub, cu piston, mobile și fără ulei",catalog:"Catalog de compresoare — Demo",surub:"Compresoare cu șurub — Demo",piston:"Compresoare cu piston — Demo",mobile:"Compresoare mobile — Demo","fara-ulei":"Compresoare fără ulei — Demo",produs:"AirHorse AHD-50A — compresor cu șurub — Demo",service:"Service pentru compresoare — Demo",despre:"Despre noi — Demo",ghid:"Ghid de cumpărare compresoare — Demo",contact:"Contact / Cere ofertă — Demo",confidentialitate:"Politica de confidențialitate — Demo",termeni:"Termeni și condiții — Demo",cookies:"Politica de cookie-uri — Demo"};
+if("scrollRestoration" in history)history.scrollRestoration="manual";
+function jumpTop(){window.scrollTo({top:0,left:0,behavior:"instant"})}
 function render(){
  var key=(location.hash||"#acasa").slice(1);if(!VIEWS[key])key="acasa";
+ jumpTop();
  app.innerHTML=VIEWS[key]();document.title=TITLES[key]||TITLES.acasa;
  document.querySelectorAll("nav.main a").forEach(function(a){a.classList.toggle("on",a.dataset.go===key)});
  document.getElementById("mmenu").classList.remove("open");
  document.getElementById("burger").setAttribute("aria-expanded","false");
- window.scrollTo(0,0);
+ jumpTop();
  if(key==="acasa")initSelector();
  if(key==="catalog")initCatalog();
  if(key==="produs")initGallery();
