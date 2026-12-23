@@ -75,8 +75,8 @@ h2{font-size:clamp(27px,3vw,36px);color:var(--navy);margin:10px 0 8px;letter-spa
 .card .go{margin-top:auto;border:1.5px solid var(--navy);color:var(--navy);border-radius:9px;padding:11px;text-align:center;font-weight:800;font-size:14px;min-height:44px;display:grid;place-items:center}
 .card:hover .go{background:var(--navy);color:#fff}
 .tag{display:inline-block;background:var(--soft);color:var(--navy);font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px}
-.feat{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:38px}
-.feat img{width:100%;aspect-ratio:4/3;object-fit:contain;object-position:center;border-radius:14px;mix-blend-mode:multiply}
+.feat{display:grid;grid-template-columns:1.28fr .88fr;gap:40px;align-items:center;background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:36px 40px;overflow:hidden}
+.feat img{width:100%;aspect-ratio:4/3;object-fit:contain;object-position:center;border-radius:14px;mix-blend-mode:multiply;transform:scale(1.07)}
 .chips{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 24px}
 .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:700;color:var(--navy)}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -178,7 +178,7 @@ form.quote{display:grid;gap:16px}
 @media(max-width:820px){
 .hero .wrap{grid-template-columns:1fr;padding-top:36px;padding-bottom:66px}.hero-img{max-width:540px}
 .selector{grid-template-columns:1fr}.feat,.cat-grid,.prod,.form-grid{grid-template-columns:1fr;gap:28px;padding:28px 0}
-.feat{padding:24px}.steps{grid-template-columns:1fr}.band .items{margin-left:0}
+.feat{padding:24px}.feat img{transform:scale(1.04)}.steps{grid-template-columns:1fr}.band .items{margin-left:0}
 .cookies{left:12px;bottom:12px;width:min(300px,calc(100vw - 24px));padding:14px}.cookies p{font-size:12.5px;margin-bottom:10px}.thumbs{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:680px) and (min-width:521px){.card h3{min-height:2.6em}}
 @media(max-width:520px){.cats{grid-template-columns:1fr}.frow{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr}
