@@ -89,7 +89,9 @@ h2{font-size:clamp(27px,3vw,36px);color:var(--navy);margin:10px 0 8px;letter-spa
 .band .kick{color:#fff}.band .items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-left:auto;align-items:stretch}
 .band .items div{text-align:center;padding:6px 20px;border-right:1px solid rgba(255,255,255,.25);font-size:13.5px;font-weight:700;line-height:1.4;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
 .band .items div:last-child{border:0}.band .items .ic{font-size:24px;display:block;margin-bottom:7px}
-.faq{max-width:840px}
+.faq-wrap{max-width:900px;margin:0 auto;text-align:center}
+.faq-wrap .kick{justify-content:center}
+.faq{max-width:900px;width:100%;margin:22px auto 0;text-align:left}
 .faq details{border:1px solid var(--line);border-radius:13px;margin-bottom:11px;background:#fff}
 .faq summary{padding:18px 20px;font-weight:800;color:var(--navy);cursor:pointer;list-style:none;min-height:44px}
 .faq summary::-webkit-details-marker{display:none}
@@ -292,7 +294,7 @@ function faqHtml(){var q=[
  ["Pot vedea produsul înainte de ofertă?","Pentru AirHorse AHD-50A ai pe site 4 poze reale pe fundal alb și video de prezentare, ca să vezi echipamentul din unghiurile importante, inclusiv interiorul."],
  ["Cum cer o ofertă?","Completează formularul în 3 pași de pe pagina Contact / Cere ofertă: tipul de compresor, aplicația și datele de contact. Sau sună-ne la numărul afișat."],
  ["Oferiți service și mentenanță?","Da, vezi pagina Service: punere în funcțiune, revizii periodice și intervenții pentru compresoarele din gamă."]];
- return '<section class="block"><div class="wrap"><div class="kick">Întrebări frecvente</div><h2>Întrebări și răspunsuri</h2><div class="faq" style="margin-top:22px">'+q.map(function(x){return "<details><summary>"+x[0]+'</summary><div class="a">'+x[1]+"</div></details>"}).join("")+"</div></div></section>"}
+ return '<section class="block"><div class="wrap"><div class="faq-wrap"><div class="kick">Întrebări frecvente</div><h2>Întrebări și răspunsuri</h2><div class="faq">'+q.map(function(x){return "<details><summary>"+x[0]+'</summary><div class="a">'+x[1]+"</div></details>"}).join("")+"</div></div></div></section>"}
 function guideCards(){var g=[
  ["Ghid de cumpărare","Cu șurub sau cu piston? Cum alegi corect","Consumul de aer face diferența: constant, zi de zi, în producție — cu șurub; intermitent, în atelier — cu piston. Vezi criteriile simple după care alegi."],
  ["Ghid de cumpărare","Când ai nevoie de un compresor fără ulei","Laboratoare, cabinete, alimentar, farmaceutic: acolo unde aerul trebuie să fie curat, fără urme de ulei, compresorul fără ulei este alegerea sigură."],
